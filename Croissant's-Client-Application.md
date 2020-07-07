@@ -21,3 +21,4 @@
 <img src="https://user-images.githubusercontent.com/50727968/86830984-4e258100-c0d1-11ea-8749-7e9de552c7a3.png" width="50%" height="50%"/>
 <img src="https://user-images.githubusercontent.com/50727968/86831624-14a14580-c0d2-11ea-9a1b-cf81f09ee18b.png " width="25%" height="25%"/>
 <br/><h2>owner가 주문한 음료의 준비를 완료했을 경우 주문 내역 화면</h2><br/>
+<img src="https://user-images.githubusercontent.com/50727968/86833884-16203d00-c0d5-11ea-9ae3-4074a186f7c6.png" width="25%" height="25%"/>
