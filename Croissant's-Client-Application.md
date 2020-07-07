@@ -17,6 +17,7 @@
 <img src="https://user-images.githubusercontent.com/50727968/86830317-824c7200-c0d0-11ea-921d-4505c8468a20.png" width="50%" height="50%"/>
 <br/><h2>다른 카페의 메뉴를 담을 경우-취소/넣기</h2><br/>
 <img src="https://user-images.githubusercontent.com/50727968/86830755-0999e580-c0d1-11ea-9771-97cd8df4ff6c.png" width="65%" height="65%"/>
-<br/><h2>결제 화면 & 결제 후 주문 내역 화면</h2><br/>
+<br/><h2>결제 화면 & 결제 후 주문 내역 및 포인트 차감 화면</h2><br/>
 <img src="https://user-images.githubusercontent.com/50727968/86830984-4e258100-c0d1-11ea-8749-7e9de552c7a3.png" width="50%" height="50%"/>
+<img src="https://user-images.githubusercontent.com/50727968/86831624-14a14580-c0d2-11ea-9a1b-cf81f09ee18b.png " width="25%" height="25%"/>
 <br/><h2>owner가 주문한 음료의 준비를 완료했을 경우 주문 내역 화면</h2><br/>
